@@ -1,0 +1,19 @@
+/* swiper색 수정 */
+.hero .swiper-button-next,
+.hero .swiper-button-prev {
+  color: #fff;
+}
+.hero .swiper-pagination-bullet {
+  background: #fff;
+  width: var(--swiper-pagination-bullet-width, var(--swiper-pagination-bullet-size, 10px));
+  height: var(--swiper-pagination-bullet-height, var(--swiper-pagination-bullet-size, 10px));
+}
+.hero .swiper-pagination-bullet-active {
+  background: #fff;
+}
+@media (max-width: 960px) {
+  .hero .swiper-button-next,
+  .hero .swiper-button-prev {
+    display: none;
+  }
+}
